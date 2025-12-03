@@ -9,6 +9,15 @@ const emailInput = document.getElementById("emailInput");
 const studentTableBody = document.getElementById("studentTableBody");
 
 
+
+function saveToLocalStorage(){
+  localStorage.setItem("students" , JSON.stringify(students));
+}
+
+
+
+
+
 // Prepare modal for "Add"
 addStudentBtn.addEventListener("click", () => {
   modalTitle.textContent = "Add Student";
@@ -18,6 +27,13 @@ addStudentBtn.addEventListener("click", () => {
 
 
 let students = [];
+
+const storedStudents = localStorage.getItem("students");
+
+if (storedStudents){
+  students = JSON.parse(storedStudents);
+  renderStudents();
+}
 
 
 function saveStudent(){
@@ -75,7 +91,10 @@ function saveStudent(){
     students.push(student);
   }
 
-  renderStudents()
+
+  saveToLocalStorage();
+
+  renderStudents();
 
 
     // ✅ CLEAR FORM INPUTS 👇
@@ -142,6 +161,7 @@ function deleteStudent(index){
 
 
   students.splice(index , 1);
+  saveToLocalStorage();
   renderStudents()
 
 }
