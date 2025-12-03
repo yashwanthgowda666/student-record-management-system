@@ -28,16 +28,16 @@ This project demonstrates core CRUD operations, state management, form validatio
 ## 📸 Screenshots
 
 ### Empty State
-![Empty State](screenshots/empty-list.png)
+![Empty State](screenshots/empty-list-v2.png)
 
 ### Add Student
-![Add Student](screenshots/add-student.png)
+![Add Student](screenshots/add-student-v2.png)
 
 ### Edit Student
-![Edit Student](screenshots/edit-student.png)
+![Edit Student](screenshots/edit-student-v2.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard-v2.png)
 
 
 ---
